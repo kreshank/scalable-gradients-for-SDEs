@@ -1,0 +1,9 @@
+{
+  "heldout_posterior_mse": 0.002432714172710081,
+  "heldout_objective": 12.931280454938952,
+  "heldout_kl": 0.7677095913885462,
+  "prior_terminal_mean": 0.2834167699292368,
+  "prior_terminal_std": 0.07684729384563328,
+  "true_terminal_mean": 0.2838182239855009,
+  "true_terminal_std": 0.1897493535705071
+}
